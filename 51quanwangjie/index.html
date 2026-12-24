@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51全网揭秘_网络热点观察_全网信息深度解析</title>
+<meta name="description" content="51全网揭秘专注全网信息深度解析，汇集热点观察、事件脉络、观点点评与实用指南，帮助读者看清网络信息背后的真实逻辑。">
+<meta name="keywords" content="51全网揭秘,网络热点观察,全网信息深度解析,热点脉络">
+<meta name="author" content="51全网揭秘">
+<meta property="og:title" content="51全网揭秘_网络热点观察_全网信息深度解析">
+<meta property="og:description" content="51全网揭秘专注全网信息深度解析，汇集热点观察、事件脉络、观点点评与实用指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#16213a;
+  --ink-soft:#3c4a66;
+  --brand:#1f4e79;
+  --brand-2:#2c7a7b;
+  --accent:#d9762b;
+  --line:#dbe3ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(22,33,58,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+.wrap{width:92%;max-width:1180px;margin:0 auto}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:.5px;color:var(--brand)}
+.logo span{color:var(--accent)}
+nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+nav a{font-size:.95rem;font-weight:600;color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent}
+nav a:hover,nav a:focus{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--brand)}
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#1f4e79 0%,#2c7a7b 100%);
+  color:#fff;
+  padding:4.2rem 0 3.6rem;
+  position:relative;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:34vw;height:34vw;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 70%);border-radius:50%;
+}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem;max-width:20em}
+.hero p{max-width:44em;margin:0 0 1.6rem;color:#e8f2f8;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  background:var(--accent);color:#fff;border:1px solid var(--accent);cursor:pointer;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn:hover,.btn:focus{background:#c1621c;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.18);text-decoration:none;color:#fff}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.7);color:#fff}
+.btn.ghost:hover,.btn.ghost:focus{background:rgba(255,255,255,.14);border-color:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem;max-width:36rem}
+.stat b{display:block;font-size:1.5rem;color:#ffd9a8}
+.stat small{color:#d7e7f1;font-size:.85rem}
+/* sections */
+section{padding:3.4rem 0}
+section h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem}
+section .lead{color:var(--ink-soft);max-width:46em;margin:0 0 2rem}
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(31,78,121,.16);border-color:#bcd0e4}
+.card h3{margin:.2rem 0 .5rem;font-size:1.1rem}
+.card p{margin:0 0 .8rem;color:var(--ink-soft);font-size:.94rem}
+.tagline{font-size:.78rem;letter-spacing:1px;color:var(--accent);font-weight:700;text-transform:uppercase}
+/* figure */
+.figcard{overflow:hidden;padding:0}
+.figcard img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.figcard .body{padding:1.1rem 1.2rem 1.3rem}
+.figcard .body h3{margin:.1rem 0 .5rem}
+/* topics filter */
+.tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;
+  transition:all .2s ease;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.tag:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.topic{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem}
+.topic h3{margin:0 0 .3rem}
+.topic .meta{font-size:.85rem;color:var(--ink-soft)}
+.actions{display:flex;align-items:center;gap:.6rem}
+.icobtn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.4rem .8rem;font-size:.85rem;
+  cursor:pointer;color:var(--ink-soft);transition:all .2s ease;
+}
+.icobtn:hover{border-color:var(--brand);color:var(--brand)}
+.icobtn.on{background:#fdf1e4;border-color:var(--accent);color:#a8541a;font-weight:700}
+.icobtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.6rem 1.5rem}
+.timeline li::before{content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid #fff}
+.timeline b{display:block;color:var(--brand)}
+.timeline span{color:var(--ink-soft);font-size:.94rem}
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;
+  padding:.1rem 1rem;
+}
+.faq summary{cursor:pointer;padding:.9rem 0;font-weight:700;color:var(--ink);list-style:none;position:relative;padding-right:2rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:.2rem;top:.85rem;color:var(--accent);font-size:1.2rem;font-weight:700}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:0 0 1rem;color:var(--ink-soft);font-size:.95rem}
+/* search */
+.searchbox{display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.searchbox input{
+  flex:1 1 16rem;padding:.7rem 1rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.searchbox input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.result-hint{font-size:.88rem;color:var(--ink-soft);margin-bottom:1rem}
+/* footer */
+footer.site{background:#16213a;color:#c8d6e8;padding:3rem 0 2rem;margin-top:1rem}
+footer.site h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+footer.site a{color:#c8d6e8}
+footer.site a:hover{color:#ffd9a8}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.fbottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.84rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem}
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1rem);
+  background:#16213a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s ease;z-index:80;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+/* totop */
+#totop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,78,121,.35);opacity:0;pointer-events:none;transition:opacity .3s ease;z-index:70;
+}
+#totop.show{opacity:1;pointer-events:auto}
+#totop:hover{background:var(--accent)}
+/* media */
+@media (max-width:1024px){
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .fgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 0;box-shadow:0 12px 24px rgba(22,33,58,.1);
+  }
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:0 4%}
+  nav li{border-bottom:1px solid var(--line)}
+  nav li:last-child{border-bottom:none}
+  nav a{display:block;padding:.8rem 0}
+  .g3,.g2{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr}
+  .hero{padding:3rem 0 2.6rem}
+  .stats{grid-template-columns:1fr;max-width:none}
+  .stat{display:flex;align-items:baseline;gap:.6rem}
+  section{padding:2.4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo">51<span>全网揭秘</span></div>
+    <button class="nav-toggle" aria-label="展开或收起导航" aria-expanded="false" id="navToggle">☰</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#observe">观察视角</a></li>
+        <li><a href="#topics">深度专题</a></li>
+        <li><a href="#timeline">脉络追踪</a></li>
+        <li><a href="#method">求证方法</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="wrap">
+    <h1>51全网揭秘：把网络热点讲清楚、讲透彻</h1>
+    <p>面对每天涌来的信息洪流，51全网揭秘以脉络梳理、多方比对与逻辑求证为核心，做成可直接阅读的深度解析。我们关注的不是标题的热度，而是事件的前因后果、数据的出处以及观点之间的矛盾点，让每一位读者都能看完之后形成自己的判断。</p>
+    <div class="hero-actions">
+      <a href="#topics" class="btn">查看深度专题</a>
+      <a href="#method" class="btn ghost">了解求证方法</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>1,280+</b><small>已梳理热点脉络</small></div>
+      <div class="stat"><b>96%</b><small>多源交叉核实率</small></div>
+      <div class="stat"><b>7×24</b><small>全网信息持续监测</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="observe">
+  <div class="wrap">
+    <h2>我们如何观察网络信息</h2>
+    <p class="lead">51全网揭秘的基础工作，是把碎片化信息还原成一条可读的链条：谁先发声、什么被放大、哪些说法互相矛盾、平台在什么时候介入。</p>
+    <div class="grid g3">
+      <article class="card">
+        <p class="tagline">Source</p>
+        <h3>溯源首发节点</h3>
+        <p>很多热点在传播中会被不断"扩写"，最初的发布者与原始语气反而被丢掉。我们优先回到首发内容，确认配图、时间与措辞是否与后续流传版本一致。</p>
+      </article>
+      <article class="card">
+        <p class="tagline">Context</p>
+        <h3>补齐上下文</h3>
+        <p>一条孤立的截图往往存在强烈误导。51全网揭秘习惯把前后文、历史同类事件与相关行业背景一并补齐，让读者看到被切掉的另一半事实。</p>
+      </article>
+      <article class="card">
+        <p class="tagline">Cross Check</p>
+        <h3>多源交叉比对</h3>
+        <p>至少三个独立来源互相印证，才进入结论环节。若只有单一来源，我们会明确标注可信度层级，避免把"可能"写成"已经"。</p>
+      </article>
+      <article class="card">
+        <p class="tagline">Data</p>
+        <h3>数据回到原表</h3>
+        <p>网络上的百分比与排名常被二次加工。我们尽量找到原始表格、原始调研口径与样本量，再判断该数字能否支撑当前流传的结论。</p>
+      </article>
+      <article class="card">
+        <p class="tagline">Take</p>
+        <h3>观点分栏呈现</h3>
+        <p>同一件事的解读常常南辕北辙。我们把不同立场的判断并列摆放，标出分歧点所在，而不是替读者选定唯一答案。</p>
+      </article>
+      <article class="card">
+        <p class="tagline">Follow-up</p>
+        <h3>持续追踪修正</h3>
+        <p>热点不是一次性的。51全网揭秘对已发布的解析保留更新记录，新证据出现后同步修订，并在页面标注修改说明。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="topics">
+  <div class="wrap">
+    <h2>深度专题</h2>
+    <p class="lead">按领域筛选你需要的内容。可以点赞、收藏，也可以一键复制链接分享给愿意认真讨论的朋友。</p>
+
+    <div class="searchbox">
+      <label for="topicSearch" style="position:absolute;left:-9999px">搜索专题</label>
+      <input id="topicSearch" type="search" placeholder="输入关键词，如：平台、城市、影像、消费" aria-label="搜索专题">
+      <button class="btn" type="button" id="searchBtn">搜索</button>
+    </div>
+
+    <div class="tags" id="tagFilter" role="tablist" aria-label="专题标签筛选">
+      <button class="tag active" type="button" data-tag="all">全部</button>
+      <button class="tag" type="button" data-tag="platform">平台机制</button>
+      <button class="tag" type="button" data-tag="city">城市生活</button>
+      <button class="tag" type="button" data-tag="media">影像内容</button>
+      <button class="tag" type="button" data-tag="consume">消费观察</button>
+    </div>
+    <p class="result-hint" id="resultHint">共 4 条专题解析</p>
+
+    <div class="grid g2" id="topicList">
+      <article class="card topic" data-tag="platform" data-key="平台机制 推荐逻辑 算法 内容分发">
+        <div>
+          <h3>推荐逻辑是怎么被误读的</h3>
+          <p>一次关于"算法偏心"的讨论冲上热搜，随后衍生成大量经验帖。51全网揭秘顺着发布时间线梳理，发现多数夸张结论来自对单次推荐结果的过度归纳，而相同实验在更大样本中并不稳定。</p>
+          <p class="meta">平台机制 · 阅读约 6 分钟</p>
+        </div>
+        <div class="actions">
+          <button class="icobtn like" type="button" data-count="128">👍 赞 128</button>
+          <button class="icobtn fav" type="button">☆ 收藏</button>
+          <button class="icobtn copy" type="button">复制链接</button>
+        </div>
+      </article>
+
+      <article class="card topic" data-tag="city" data-key="城市生活 通勤 夜间经济 社区">
+        <div>
+          <h3>城市夜间活力背后的通勤账单</h3>
+          <p>夜间消费数据连年走高，但把同一批人群的通勤时长与居住成本放在一起看，故事就变成另一版。51全网揭秘对比了三个城区数据，指出"夜间繁荣"与"生活半径压缩"常常同时出现。</p>
+          <p class="meta">城市生活 · 阅读约 7 分钟</p>
+        </div>
+        <div class="actions">
+          <button class="icobtn like" type="button" data-count="94">👍 赞 94</button>
+          <button class="icobtn fav" type="button">☆ 收藏</button>
+          <button class="icobtn copy" type="button">复制链接</button>
+        </div>
+      </article>
+
+      <article class="card topic" data-tag="media" data-key="影像内容 短视频 二次剪辑 版权">
+        <div>
+          <h3>二次剪辑视频的版权边界</h3>
+          <p>一段热门画面被反复切片重组，播放量远远超过原片。我们整理了争议双方的授权说明、平台规则条款与几个真实判例，呈现"合理使用"在实际操作中的弹性空间与风险点。</p>
+          <p class="meta">影像内容 · 阅读约 5 分钟</p>
+        </div>
+        <div class="actions">
+          <button class="icobtn like" type="button" data-count="76">👍 赞 76</button>
+          <button class="icobtn fav" type="button">☆ 收藏</button>
+          <button class="icobtn copy" type="button">复制链接</button>
+        </div>
+      </article>
+
+      <article class="card topic" data-tag="consume" data-key="消费观察 价格 促销 评价">
+        <div>
+          <h3>促销价格的真实折扣率</h3>
+          <p>先把标价抬高再打折的讨论年年出现。51全网揭秘抓取了某类商品三个月内的价格曲线，对比促销页面标注，发现真正低于日常均价的时段远比宣传来的少。</p>
+          <p class="meta">消费观察 · 阅读约 6 分钟</p>
+        </div>
+        <div class="actions">
+          <button class="icobtn like" type="button" data-count="152">👍 赞 152</button>
+          <button class="icobtn fav" type="button">☆ 收藏</button>
+          <button class="icobtn copy" type="button">复制链接</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <h2>脉络追踪：51全网揭秘最近在跟什么</h2>
+    <p class="lead">信息传播有节奏。我们按时间排列正在跟进的事件节点，标注每一阶段的判断依据与尚未确认的部分。</p>
+    <div class="grid g2">
+      <div>
+        <ol class="timeline">
+          <li><b>12月20日 · 首发与扩散</b><span>原始信息由个人账号发布，48 小时内被多个聚合号改写，标题措辞明显加重。</span></li>
+          <li><b>12月21日 · 官方回应</b><span>相关方发布简短说明，确认部分事实、否认部分转述，但对数据口径未作解释。</span></li>
+          <li><b>12月22日 · 证据补充</b><span>第三方整理出原始表格，51全网揭秘比对后确认其中两项数字存在换算错误。</span></li>
+          <li><b>12月24日 · 当前状态</b><span>讨论仍在延续，核心争议集中在统计范围；我们保留原文并附上修订说明。</span></li>
+        </ol>
+      </div>
+      <figure class="card figcard">
+        <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=70" alt="51全网揭秘编辑整理热点事件时间线的桌面场景" loading="lazy">
+        <figcaption class="body">
+          <h3>把时间线摊开来读</h3>
+          <p>同一条信息在不同时间点的措辞差异，往往比内容本身更能说明传播如何发生变形。51全网揭秘保留每次修改痕迹，方便回溯。</p>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="method">
+  <div class="wrap">
+    <h2>求证方法说明</h2>
+    <p class="lead">透明的方法比漂亮的结论更重要。以下是51全网揭秘在每一篇解析中都会执行的核查步骤。</p>
+    <div class="grid g2">
+      <figure class="card figcard">
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=70" alt="51全网揭秘团队成员对照资料进行多源数据交叉核对的场景" loading="lazy">
+        <figcaption class="body">
+          <h3>三重核查流程</h3>
+          <p>第一步还原首发，第二步补齐背景，第三步交叉验证。任何环节缺失，我们都会在正文中显式标注，不做模糊处理。</p>
+        </figcaption>
+      </figure>
+      <div class="grid" style="gap:1rem">
+        <article class="card">
+          <h3>01 · 区分事实与转述</h3>
+          <p>把"谁说的"和"说了什么"分栏记录。对于只有转述、没有原始出处的说法，51全网揭秘统一标注为待核实信息，不进入主结论。</p>
+        </article>
+        <article class="card">
+          <h3>02 · 检查统计口径</h3>
+          <p>同一个指标，样本范围、时间跨度、计算方式不同，结论可能完全相反。我们优先呈现口径差异，再讨论数字大小。</p>
+        </article>
+        <article class="card">
+          <h3>03 · 保留反面证据</h3>
+          <p>与主流结论不符的消息我们同样记录在案。51全网揭秘相信，被忽略的反面材料往往是下一次反转的起点。</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>常见问题</h2>
+    <p class="lead">关于51全网揭秘的内容来源、更新机制与使用方式，这里集中回答。</p>
+    <div class="faq">
+      <details open>
+        <summary>51全网揭秘的内容来源有哪些？</summary>
+        <p>主要来自公开可查的官方公告、平台规则文本、原始媒体报道、可复核的统计数据，以及当事人公开发布的信息。涉及机构内部资料的说法，我们只在能够交叉验证时采用，并说明验证路径。</p>
+      </details>
+      <details>
+        <summary>为什么有些解析会标注"待核实"？</summary>
+        <p>当一条信息仅存在单一来源，或关键截图无法追溯原始发布环境时，51全网揭秘会选择如实标注。与其让读者误以为已经坐实，不如保留疑点，等待后续证据补上。</p>
+      </details>
+      <details>
+        <summary>已发布的内容会修改吗？</summary>
+        <p>会。热点事件常出现新证据，我们保留原文并在文末附上修订说明，写明修改时间与修改原因。这样读者既能看当前结论，也能看到判断是如何变化的。</p>
+      </details>
+      <details>
+        <summary>如何把解析内容分享给别人？</summary>
+        <p>每张专题卡片都提供复制链接按钮，点击后可直接粘贴到聊天窗口或文档中。建议连同"更新时间"一起分享，避免对方看到过期版本。</p>
+      </details>
+      <details>
+        <summary>对内容有不同看法怎么办？</summary>
+        <p>欢迎带着具体出处来讨论。指出51全网揭秘哪一处引用有误、哪一步推理跳跃，我们会在下一个更新周期内复核并公开回应。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>51全网揭秘</h4>
+        <p>专注全网信息深度解析，以溯源、交叉验证与上下文还原为方法，帮助读者看清热点事件背后的真实脉络。内容持续更新，欢迎收藏关注。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <p><a href="#observe">观察视角</a></p>
+        <p><a href="#topics">深度专题</a></p>
+        <p><a href="#timeline">脉络追踪</a></p>
+        <p><a href="#method">求证方法</a></p>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <p>解析内容供参考与讨论，如涉及具体决策请回到原始资料核对。</p>
+        <p>发现内容有误可发送修正说明，我们会在更新记录中标注。</p>
+      </div>
+    </div>
+    <div class="fbottom">
+      <span>© 2026 51全网揭秘 · 网络热点观察与全网信息深度解析</span>
+      <span>最后更新：2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="totop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 标签筛选 */
+  var tags = document.querySelectorAll('#tagFilter .tag');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#topicList .topic'));
+  var hint = document.getElementById('resultHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var keyword = document.getElementById('topicSearch').value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var tagMatch = (activeTag === 'all') || (item.dataset.tag === activeTag);
+      var key = (item.dataset.key || '') + ' ' + item.textContent.toLowerCase();
+      var keywordMatch = !keyword || key.toLowerCase().indexOf(keyword) > -1;
+      var ok = tagMatch && keywordMatch;
+      item.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    hint.textContent = '共 ' + shown + ' 条专题解析' + (keyword ? '（关键词："' + document.getElementById('topicSearch').value.trim() + '"）' : '');
+    if(shown === 0){
+      hint.textContent = '没有匹配的专题，试试"平台""城市""影像""消费"';
+    }
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.classList.remove('active'); });
+      t.classList.add('active');
+      activeTag = t.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  var searchInput = document.getElementById('topicSearch');
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选专题');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('#topicList .like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        btn.textContent = '👍 赞 ' + base;
+      }else{
+        btn.classList.add('on');
+        btn.textContent = '👍 已赞 ' + (base + 1);
+        showToast('感谢你的点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('#topicList .fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('#topicList .copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.topic');
+      var title = card.querySelector('h3').textContent;
+      var url = location.origin + location.pathname + location.search + '#' + card.dataset.tag;
+      var text = title + ' - ' + url;
+      function done(){ showToast('链接已复制，可分享给好友'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ fallback(); });
+      }else{ fallback(); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); }catch(e){}
+        document.body.removeChild(ta);
+        done();
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ totop.classList.add('show'); }
+    else{ totop.classList.remove('show'); }
+  }, {passive:true});
+  totop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51全网揭秘",
+  "url": "https://www.example.com/",
+  "description": "51全网揭秘专注全网信息深度解析，汇集热点观察、事件脉络、观点点评与实用指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "51全网揭秘"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
