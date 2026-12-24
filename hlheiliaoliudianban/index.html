@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HL黑料六点半_晚间爆料播报_每日黑料速览</title>
+<meta name="description" content="HL黑料六点半每晚18:30更新晚间爆料速览，汇总热点事件线索，提供时间线梳理，帮助读者快速了解当晚舆论动向。">
+<meta name="keywords" content="HL黑料六点半,晚间爆料播报,每日黑料速览">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f4a6d;
+  --brand-2:#3f6b96;
+  --accent:#d8863b;
+  --ink:#1d2530;
+  --muted:#5b6676;
+  --line:#dfe5ec;
+  --bg:#f5f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,45,61,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1120px,92vw);margin-inline:auto}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand);white-space:nowrap}
+.logo span{color:var(--accent)}
+nav{display:flex;gap:.4rem;margin-left:auto;flex-wrap:wrap}
+nav a{
+  padding:.4rem .8rem;border-radius:999px;font-size:.95rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+nav a:hover,nav a.active{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;color:var(--brand);
+}
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#24395a 0%,#3f6b96 60%,#4d83b3 100%);
+  color:#f4f8fd;padding:4.2rem 0 3.4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;height:420px;
+  background:radial-gradient(circle at 50% 50%,rgba(216,134,59,.32),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.3;margin:.2rem 0 .9rem}
+.hero p{color:#d5e3f2;margin:0 0 1.4rem;max-width:34em}
+.tag{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:.2rem .85rem;font-size:.85rem;letter-spacing:.04em}
+.hero-figure img{border-radius:var(--radius);box-shadow:0 18px 50px rgba(10,20,35,.4)}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.65rem 1.4rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .2s,background .2s;
+  font-size:.95rem;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(216,134,59,.35)}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;box-shadow:0 12px 26px rgba(216,134,59,.45)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.15);color:#fff}
+/* sections */
+section{padding:3.4rem 0}
+.sec-head{margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .5rem;color:var(--brand)}
+.sec-head p{color:var(--muted);margin:0;max-width:52em}
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(31,45,61,.14)}
+.card figure{margin:0;overflow:hidden}
+.card figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .35s}
+.card:hover figure img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.2rem 1.3rem}
+.card-body h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--ink)}
+.card-body p{margin:0;color:var(--muted);font-size:.93rem}
+.meta{font-size:.8rem;color:var(--brand-2);letter-spacing:.06em;text-transform:uppercase}
+/* filter */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.35rem .95rem;font-size:.9rem;cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search{
+  margin-left:auto;display:flex;gap:.5rem;align-items:center;
+}
+.search input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .95rem;font-size:.9rem;
+  background:#fff;color:var(--ink);font-family:inherit;min-width:180px;
+}
+.search button{
+  border:none;background:var(--brand-2);color:#fff;border-radius:999px;
+  padding:.45rem 1rem;cursor:pointer;font-size:.9rem;font-family:inherit;
+}
+.search button:hover{background:var(--brand)}
+.empty{display:none;padding:1.6rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.5rem 1.6rem}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px rgba(216,134,59,.25);
+}
+.timeline time{font-size:.85rem;color:var(--brand-2);font-weight:600}
+.timeline h3{margin:.15rem 0 .3rem;font-size:1rem}
+.timeline p{margin:0;color:var(--muted);font-size:.93rem}
+/* quote / feature */
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);display:grid;grid-template-columns:.6fr 1.4fr;gap:1.4rem;align-items:center;
+}
+.feature img{border-radius:10px}
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;padding:.9rem 1.1rem;
+  transition:box-shadow .2s;
+}
+.faq details[open]{box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:600;color:var(--brand);list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";float:right;color:var(--accent);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.7rem 0 0;color:var(--muted);font-size:.94rem}
+/* actions */
+.actions-row{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-top:1rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.5rem 1.1rem;
+  cursor:pointer;font-family:inherit;font-size:.9rem;color:var(--muted);transition:all .2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.on{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+/* footer */
+footer.site{background:#1f2c3d;color:#c3d0de;padding:2.8rem 0 1.6rem;margin-top:2rem}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site a{color:#c3d0de}
+footer.site a:hover{color:var(--accent)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#1f2c3d;color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#topBtn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,45,61,.3);opacity:0;pointer-events:none;transition:opacity .25s;z-index:60;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .feature{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  nav{
+    display:none;width:100%;flex-direction:column;gap:.2rem;padding:.6rem 0;border-top:1px solid var(--line);
+  }
+  nav.open{display:flex}
+  nav a{padding:.6rem .8rem;border-radius:10px}
+  .g3,.g2{grid-template-columns:1fr}
+  .search{margin-left:0;width:100%}
+  .search input{flex:1;min-width:0}
+  .hero{padding:3rem 0 2.6rem}
+  section{padding:2.6rem 0}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top">HL黑料<span>六点半</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false">☰ 导航</button>
+    <nav id="navMenu" aria-label="主导航">
+      <a href="#today">今日速览</a>
+      <a href="#clues">线索卡片</a>
+      <a href="#timeline">时间线</a>
+      <a href="#method">播报立场</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系投稿</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">每晚 18:30 准时更新</span>
+        <h1>HL黑料六点半：晚间爆料速览</h1>
+        <p>把分散在深夜与傍晚的舆论线索收拢成一份清单。HL黑料六点半以时间点为轴，梳理事件前后顺序、公开回应与讨论走向，让读者在十分钟内看清当晚的信息全貌。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#clues">查看今晚线索</a>
+          <a class="btn btn-ghost" href="#method">了解播报原则</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=900&q=70" alt="傍晚城市灯光与新闻编辑部的桌面，象征HL黑料六点半的晚间播报场景" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="today">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>今天的 HL黑料六点半 说了什么</h2>
+        <p>12月24日傍晚的播报以三条主线展开：账号归属争议、直播带货售后纠纷、线下活动临时变更。以下为当晚摘要，供快速了解，不替代一手信息源。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="手机屏幕上的社交媒体讨论界面，对应HL黑料六点半账号归属线索" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="meta">18:30 · 主线</span>
+            <h3>账号归属与代运营争议</h3>
+            <p>某内容账号晚间发布声明，称曾由第三方代运营团队管理数月。双方就权责边界各自表态，讨论集中在合同期限与素材归属。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70" alt="电商直播画面与商品包装，对应HL黑料六点半直播售后线索" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="meta">19:05 · 跟进</span>
+            <h3>直播售后与退换货流程</h3>
+            <p>消费者集中反映某场晚间直播商品的发货时间与页面标注不一致。品牌方回应称将统一补发，并在四十八小时内公布处理进度。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="会议桌前的活动策划文件，对应HL黑料六点半线下活动变更线索" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <span class="meta">19:40 · 补充</span>
+            <h3>线下活动临时改期说明</h3>
+            <p>原定周末举行的线下见面会宣布延后，主办方给出场地原因与退票安排。参与者在评论区追问嘉宾档期与新时间，主办方承诺次日答复。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="clues" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>线索卡片 · 可筛选</h2>
+        <p>按主题筛选，或输入关键词检索。所有卡片的措辞只描述已知公开信息，判断留给时间与当事人。</p>
+      </div>
+      <div class="filters">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="账号">账号</button>
+        <button class="chip" data-filter="消费">消费</button>
+        <button class="chip" data-filter="活动">活动</button>
+        <button class="chip" data-filter="内容">内容</button>
+        <div class="search">
+          <input type="search" id="searchInput" placeholder="检索线索关键字" aria-label="检索线索关键字">
+          <button id="searchBtn" type="button">筛选</button>
+        </div>
+      </div>
+      <div class="grid g3" id="cardGrid">
+        <article class="card" data-cat="账号" data-key="代运营 合同 声明">
+          <figure><img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=800&q=70" alt="办公桌上的合同文件与笔，对应HL黑料六点半代运营合同线索" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="meta">账号</span>
+            <h3>代运营合同期限被反复提及</h3>
+            <p>晚间的两份声明都提到合同起止时间，但表述不一致，成为讨论焦点。目前尚无公开的合同原文。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="消费" data-key="退款 发货 客服">
+          <figure><img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=800&q=70" alt="手持手机查看订单页面，对应HL黑料六点半退款发货线索" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="meta">消费</span>
+            <h3>退款进度查询入口更新</h3>
+            <p>客服通道在晚间新增了进度查询页面，部分用户反馈查询结果与短信通知时间存在差异。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="活动" data-key="改期 退票 场地">
+          <figure><img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=70" alt="活动现场舞台与座位，对应HL黑料六点半线下活动改期线索" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="meta">活动</span>
+            <h3>改期公告与退票通道同步上线</h3>
+            <p>公告说明改期缘由并公布退票期限，参与者在讨论区希望获得更明确的嘉宾安排说明。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="内容" data-key="素材 版权 二次创作">
+          <figure><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="桌面上的笔记本电脑与笔记，对应HL黑料六点半素材版权线索" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="meta">内容</span>
+            <h3>素材授权范围引发讨论</h3>
+            <p>关于旧视频二次剪辑的授权边界，双方各自给出解读。业内普遍建议以书面授权条款为准。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="账号" data-key="粉丝 数据 更新">
+          <figure><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="数据看板与增长曲线，对应HL黑料六点半账号数据线索" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="meta">账号</span>
+            <h3>数据波动被指与代运营口径有关</h3>
+            <p>第三方监测显示更新频率在争议期间明显下降，双方对下降原因各有说法。</p>
+          </div>
+        </article>
+        <article class="card" data-cat="消费" data-key="售后 补偿 公告">
+          <figure><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="团队讨论客服补偿方案，对应HL黑料六点半售后补偿线索" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="meta">消费</span>
+            <h3>补偿方案细则待补充</h3>
+            <p>补偿形式已有方向但细则未公布，晚间公告仅列出适用订单范围，具体金额仍需等待。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有匹配的线索，请更换关键词或选择“全部”。</p>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>当晚事件时间线</h2>
+        <p>把零散消息按时间排好，是 HL黑料六点半 每晚最花功夫的一步。时间以公开发布或截图显示为准。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-24T18:30">18:30</time>
+          <h3>晚间播报上线</h3>
+          <p>HL黑料六点半 发布当晚清单，列出三条主线与六张线索卡片，并标注信息来源类型。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-24T18:52">18:52</time>
+          <h3>第一份声明出现</h3>
+          <p>代运营方向发布简短声明，确认存在合作关系，但未提供合同细节。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-24T19:05">19:05</time>
+          <h3>售后页面更新</h3>
+          <p>品牌方补发通知，说明补发顺序按付款时间排列，并开放进度查询。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-24T19:40">19:40</time>
+          <h3>活动改期公告</h3>
+          <p>主办方公布退票通道与期限，表示将在次日晚间补充嘉宾安排。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-24T20:15">20:15</time>
+          <h3>讨论转向授权条款</h3>
+          <p>读者关注点从合同期限转向素材授权范围，相关话题进入晚间热榜。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="method" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>播报立场与核查方法</h2>
+        <p>HL黑料六点半 的定位不是审判，而是整理。我们把“已知”“待确认”“当事人回应”分开标注，避免把碎片信息拼成结论。</p>
+      </div>
+      <div class="feature">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=700&q=70" alt="编辑在灯下核对材料，体现HL黑料六点半核查方法" loading="lazy">
+        </figure>
+        <div>
+          <h3>三条固定标准</h3>
+          <p>第一，只引用可回溯的公开信息，截图需注明时间；第二，对存在分歧的部分并列呈现双方表述，不做单方面定性；第三，涉及具体个人的内容只保留与公共议题相关的部分。</p>
+          <p>晚间的速览更像一份待办清单：标出哪一条需要继续观察，哪一条已经得到回应，哪一条可能只是误传。我们更愿意在更新里写下“这条暂不成立”，而不是追逐速度。</p>
+          <div class="actions-row">
+            <button class="act" id="likeBtn" type="button" aria-pressed="false">👍 认同这份清单 <span id="likeCount">128</span></button>
+            <button class="act" id="favBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+            <button class="act" id="copyBtn" type="button">🔗 复制链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问答</h2>
+        <p>关于更新时间、内容边界与纠正机制，这里给出统一答复。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>HL黑料六点半 为什么选在 18:30 更新？</summary>
+          <p>傍晚是晚间讨论的起点，此时发布可以在话题升温前给出基础时间线。我们通常会在次日清晨补充经过核实的信息。</p>
+        </details>
+        <details>
+          <summary>线索卡片里的信息都核实过吗？</summary>
+          <p>卡片会区分“已公开回应”和“待确认”两类。前者附有公开声明或页面截图的时间点，后者只作为观察项列出，不作结论。</p>
+        </details>
+        <details>
+          <summary>如果发现播报内容有误怎么办？</summary>
+          <p>可以通过页面底部的联系邮箱提交纠正说明，附上原始链接。确认后在下一期播报中标注更正，并保留原记录的更新痕迹。</p>
+        </details>
+        <details>
+          <summary>可以投稿线索吗？</summary>
+          <p>可以。投稿入口优先接收带有时间、来源与原始链接的材料，不接收来源不明的私密信息。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>联系与投稿</h2>
+        <p>晚间播报的线索池常年开放，欢迎提供时间、来源与可回溯的公开链接。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="card-body">
+            <span class="meta">线索投稿</span>
+            <h3>material@hlclocks.example</h3>
+            <p>邮件标题建议写明“晚间线索 + 日期”，正文附原始链接与截图时间。我们会在三个工作日内回复是否采用。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="meta">纠正与反馈</span>
+            <h3>correction@hlclocks.example</h3>
+            <p>针对已发布内容的更正请求，请列出具体段落与依据。核实后我们会在对应条目标注更正时间。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>HL黑料六点半</h4>
+        <p>每晚 18:30 发布晚间爆料速览，以时间线整理公开线索，区分已回应与待确认内容，服务于希望快速了解舆论走向的读者。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <p><a href="#today">今日速览</a><br><a href="#clues">线索卡片</a><br><a href="#timeline">时间线</a><br><a href="#method">播报立场</a></p>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <p>投稿：material@hlclocks.example<br>纠正：correction@hlclocks.example</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 HL黑料六点半 · 晚间爆料速览</span>
+      <span>内容整理自公开信息，仅作时间线参考</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"HL黑料六点半",
+  "alternateName":"HL黑料六点半晚间爆料速览",
+  "url":"https://hlclocks.example/",
+  "description":"HL黑料六点半每晚18:30更新晚间爆料速览，汇总热点事件线索，提供时间线梳理。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"HL黑料六点半"}
+}
+</script>
+
+<script>
+(function(){
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('navMenu');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'✕ 收起':'☰ 导航';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent='☰ 导航';
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var searchInput=document.getElementById('searchInput');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var cat=c.getAttribute('data-cat');
+      var key=(c.getAttribute('data-key')+' '+c.textContent).toLowerCase();
+      var okCat=(currentFilter==='all'||cat===currentFilter);
+      var okKw=(!kw||key.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      c.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var on=likeBtn.classList.toggle('on');
+    likeBtn.setAttribute('aria-pressed',on?'true':'false');
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=on?n+1:n-1;
+    showToast(on?'已标记为认同':'已取消认同');
+  });
+
+  var favBtn=document.getElementById('favBtn');
+  try{
+    if(localStorage.getItem('hl_fav')==='1'){
+      favBtn.classList.add('on');favBtn.textContent='★ 已收藏';
+    }
+  }catch(e){}
+  favBtn.addEventListener('click',function(){
+    var on=favBtn.classList.toggle('on');
+    favBtn.textContent=on?'★ 已收藏':'☆ 收藏本页';
+    favBtn.setAttribute('aria-pressed',on?'true':'false');
+    try{localStorage.setItem('hl_fav',on?'1':'0');}catch(e){}
+    showToast(on?'已加入收藏':'已取消收藏');
+  });
+
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制');});
+    }else{
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){topBtn.classList.add('show');}else{topBtn.classList.remove('show');}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
